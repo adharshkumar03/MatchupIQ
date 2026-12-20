@@ -1,0 +1,6 @@
+{
+  "name": "MatchupIQ",
+  "description": "AI-Powered Cricket Batter vs Bowler Analysis Platform. Understand the Bowler. Master the Matchup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
